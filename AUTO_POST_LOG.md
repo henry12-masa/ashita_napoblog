@@ -18,3 +18,4 @@
 | 2026-12-16 | best-time-of-day | 大事な作業は一日のいつやるか。時間帯による調子の波と、予定の組み方 | time(時間と集中) | 2348字 | when(新規), deep-work | 未(git操作が許可されず。11/07〜12/12の12本も未push) |
 | 2026-12-19 | impostor-feelings | 「いつか実力がばれる」と不安な人へ。インポスター現象の研究と、気持ちとの付き合い方 | career(仕事と生き方) | 2366字 | self-compassion, mindset | 未(git操作が許可されず。11/07〜12/16の13本も未push) |
 | 2026-12-23 | good-news-response | 相手の「いい知らせ」にどう返すか。喜びを一緒に喜ぶ聞き方と、関係の研究 | relationships(人間関係) | 2537字 | how-to-win, good-life | 未(git操作が許可されず。11/07〜12/19の14本も未push) |
+| 2026-12-26 | track-progress | 続けたいことは、記録をつける。「進み具合を確かめる」ことと目標の研究 | habits(習慣づくり) | 2526字 | atomic-habits, succeed | 済(11/07〜12/23の未push分15本もまとめてpush。リモートのllms.txtコミットを取り込み、手元の12-15版を残した) |
