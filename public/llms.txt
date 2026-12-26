@@ -1,24 +1,26 @@
 # あしたの習慣
 
-> 自己啓発に特化したブログ。習慣・考え方・時間の使い方・学び方・人間関係・睡眠と運動を、研究と名著をもとに「今日できる一歩」に落として紹介する。
+> 自己啓発を、今日できる小さな一歩に。習慣・考え方・時間の使い方を、心理学などの研究と名著から読み解くブログ。
 
 - 公開URL: https://ashita.napoblog.com/
 - 運営: [ナポブログ](https://napoblog.com/)
 
 ## 主なページ
 
-- [トップ(今日の一歩・テーマ・新着・本棚)](https://ashita.napoblog.com/)
-- [記事一覧 / 記事](https://ashita.napoblog.com/posts)
-- [テーマ一覧 / テーマ別](https://ashita.napoblog.com/themes)
-- [本棚(記事で紹介した本とAmazonリンク)](https://ashita.napoblog.com/books)
+- [トップ](https://ashita.napoblog.com/)
+- [記事一覧](https://ashita.napoblog.com/posts)
+- [テーマから探す](https://ashita.napoblog.com/themes)
+- [本棚(紹介した本)](https://ashita.napoblog.com/books)
+- [はじめての人へ](https://ashita.napoblog.com/tag/beginner)
+- [研究からわかること](https://ashita.napoblog.com/tag/research)
 - [検索](https://ashita.napoblog.com/search)
-- [このサイトについて / プライバシーポリシー](https://ashita.napoblog.com/pages/about)
+- [このサイトについて](https://ashita.napoblog.com/pages/about)
 
 ## 機械可読データ
 
 - [サイトマップ](https://ashita.napoblog.com/sitemap.xml)
 - [RSSフィード](https://ashita.napoblog.com/rss.xml)
 
-最終更新: 2026-12-05
+最終更新: 2026-12-15
 
 <!-- aio-generated -->
