@@ -32818,15 +32818,14 @@
 						"small-step"
 					]
 				}
-			}
-		],
-		"pages": [
+			},
 			{
-				"id": "page-about",
-				"slug": "about",
+				"id": "post-music-while-studying",
+				"slug": "music-while-studying",
 				"status": "published",
 				"data": {
-					"title": "このサイトについて",
+					"title": "勉強中に音楽を聞くと集中できる?歌詞の有無と作業で変える選び方",
+					"excerpt": "好きな曲を流しながらの勉強は、はかどるのでしょうか。読む・覚える作業への影響を調べた研究をもとに、音の使い分けと自分での確かめ方を紹介します。",
 					"content": [
 						{
 							"_type": "block",
@@ -32837,7 +32836,7 @@
 								{
 									"_type": "span",
 									"_key": "k3d0",
-									"text": "「あしたの習慣」は、自己啓発に特化したブログです。習慣づくり、考え方、時間の使い方、学び方、人間関係、睡眠や運動まで、昨日より少し楽に、少し前向きに過ごすためのヒントを紹介しています。",
+									"text": "机に向かったら、まずイヤホンをつけて好きな曲を流す。そんな勉強の始め方をしている人は多いと思います。一方で、気づくと歌を口ずさんでいて、同じ行を何度も読んでいた、という経験もあるのではないでしょうか。",
 									"marks": []
 								}
 							]
@@ -32845,13 +32844,13 @@
 						{
 							"_type": "block",
 							"_key": "k3d1",
-							"style": "h2",
+							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
 									"_key": "k3d2",
-									"text": "大切にしていること",
+									"text": "勉強中の音楽は、よいのか、よくないのか。研究を見ると、ひと言では答えられません。ただ、「何をするときに」「どんな音を」と分けて考えると、選び方の手がかりが見えてきます。",
 									"marks": []
 								}
 							]
@@ -32859,43 +32858,41 @@
 						{
 							"_type": "block",
 							"_key": "k3d3",
-							"style": "normal",
+							"style": "h2",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
 									"_key": "k3d4",
-									"text": "根拠のあることを書く。",
-									"marks": [
-										"strong"
-									]
-								},
-								{
-									"_type": "span",
-									"_key": "k3d5",
-									"text": "心理学などの研究や、長く読み継がれている名著をもとに書いています。研究の結果が分かれていることや、効果が小さいとわかってきたことは、そのまま書きます。",
+									"text": "全体を平均すると、はっきりしない",
 									"marks": []
 								}
 							]
 						},
 						{
 							"_type": "block",
-							"_key": "k3d6",
+							"_key": "k3d5",
 							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k3d7",
-									"text": "すぐに試せる形にする。",
-									"marks": [
-										"strong"
-									]
-								},
+									"_key": "k3d6",
+									"text": "ドイツのケムニッツ工科大学などの研究者、ユリアーネ・ケンプフェらは、大人を対象にした背景音楽の研究を集めて分析し、学術誌「Psychology of Music」に発表しました。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3d7",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
 								{
 									"_type": "span",
 									"_key": "k3d8",
-									"text": "どの記事も、最後に「今日の一歩」をつけています。読んで終わりではなく、1つだけ試してみることを大切にしています。",
+									"text": "全体をまとめると、音楽の影響はほぼゼロという結果でした。ただし著者らは、これは影響がないというより、よい影響と悪い影響が打ち消し合った可能性が高いと説明しています。",
 									"marks": []
 								}
 							]
@@ -32909,6 +32906,736 @@
 								{
 									"_type": "span",
 									"_key": "k3da",
+									"text": "項目ごとに見ると、音楽がない場合と比べて、背景音楽は",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k3db",
+									"text": "読むこと",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3dc",
+									"text": "を妨げ、",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k3dd",
+									"text": "記憶",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3de",
+									"text": "にも小さなマイナスがありました。反対に、",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k3df",
+									"text": "気分の反応",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3dg",
+									"text": "と",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k3dh",
+									"text": "スポーツの成績",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3di",
+									"text": "にはプラスの影響が見られました。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3dj",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3dk",
+									"text": "ただし、細かく分けて比べられる研究は多くなかったことも、著者らは述べています。傾向の目安として受け止めるのがよさそうです。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3dl",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3dm",
+									"text": "歌詞のある曲は、妨げになりやすい",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3dn",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3do",
+									"text": "ポルトガルのポルト大学の研究者、アレサンドラ・ソウザとルイス・レアル・バルボザは、2023年の研究で、大学生にオンラインで課題に取り組んでもらいました。条件は、静かな状態、歌詞のない音楽(ローファイ・ヒップホップ)、歌詞のある曲の3つです。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3dp",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3dq",
+									"text": "歌詞のある曲を聞いたときは、静かなときに比べて、言葉の記憶、目で見たものの記憶、文章の読解の成績が下がりました。計算では、はっきりした差は確認されませんでした。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3dr",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3ds",
+									"text": "一方、歌詞のない音楽では、成績が下がるとも上がるともいえない結果でした。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3dt",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3du",
+									"text": "この研究で使われたのは、参加者の母語であるポルトガル語の歌詞の曲です。外国語の歌ならどうなるかは、この結果だけではわかりません。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3dv",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3dw",
+									"text": "「好きな曲なら大丈夫」とは限らない",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3dx",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3dy",
+									"text": "好きな曲なら気が散らない、と思うかもしれません。イギリスのカーディフ・メトロポリタン大学のニック・パーハムらは、画面などに順に示された8つの子音を、順番どおりに思い出す課題でこれを調べました。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3dz",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3e0",
+									"text": "結果は、好きな曲でも嫌いな曲でも、静かなときより成績が下がり、下がり方に好みによる差は見られませんでした。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3e1",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3e2",
+									"text": "これは順番を覚える実験室の課題なので、勉強のすべてにあてはまるわけではありません。それでも、電話番号や手順、年代の並びのように、順番どおりに覚えたいときは、静かな環境を選ぶ理由になります。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3e3",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3e4",
+									"text": "作業ごとに、音を切り替える",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3e5",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3e6",
+									"text": "ここまでの研究をもとにすると、次のような使い分けが考えられます。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3e7",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3e8",
+									"text": "読む・覚える",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3e9",
+									"text": ":できれば音楽を止める。音がほしい場合も、歌詞のある曲は避ける",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k3ea",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3eb",
+									"text": "問題を解いて思い出す",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3ec",
+									"text": ":静かにするのが無難。周りの音が気になるなら、耳栓や静かな場所を試す",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k3ed",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3ee",
+									"text": "書き写し、片づけ、単語カード作り",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3ef",
+									"text": ":負担の軽い作業なので、好きな曲を使う余地がある",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k3eg",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3eh",
+									"text": "始める前",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3ei",
+									"text": ":好きな曲を1曲だけ聞いて気分を整え、終わったら止めて机に向かう",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k3ej",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3ek",
+									"text": "下の2つは研究で直接確かめた方法ではなく、「読むことや記憶は妨げられやすく、気分にはよい影響がある」という結果から考えた例です。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3el",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3em",
+									"text": "音楽を聞く目的が眠気覚ましや、やる気を出すことなら、曲を流し続ける代わりに、休憩の時間にまとめて楽しむ方法もあります。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3en",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k3ep",
+									"href": "/posts/retrieval-practice"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3eo",
+									"text": "覚える勉強そのもののやり方は、",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k3eq",
+									"text": "『読み返すより、思い出す。記憶に残る勉強法』",
+									"marks": [
+										"k3ep"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3er",
+									"text": "で紹介している「思い出す練習」が参考になります。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3es",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3et",
+									"text": "「無音だと落ち着かない」ときは",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3eu",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3ev",
+									"text": "静かすぎると、かえって始める気になれない人もいます。そういうときは、いきなり無音にせず、段階を分けると試しやすくなります。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3ew",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3ex",
+									"text": "まず、歌詞のある曲を歌詞のない曲に替えてみます。慣れてきたら、読む時間と覚える時間だけ止めます。たとえば「読んでいる15分は止める、ノートを整える時間は流す」というように、作業の区切りを合図にすると、迷わず切り替えられます。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3ey",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3ez",
+									"text": "カフェのざわめきや雨音のような環境音は、この記事で紹介した研究では条件に入っていないものが多く、ここから良し悪しは言えません。使うなら、自分で比べて決めるのがよさそうです。近くの会話が気になる場所では、音を重ねて隠すより、席や時間帯を変えるほうが手軽なこともあります。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3f0",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3f1",
+									"text": "自分で比べてみる",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3f2",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3f3",
+									"text": "研究の結果は、たくさんの人の平均です。音の感じ方には個人差もあるので、自分の勉強で一度比べてみるのがおすすめです。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3f4",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3f5",
+									"text": "同じくらいの難しさの内容を、10分は音楽あり、10分は音楽なしで読みます。読み終えたら本を閉じて、覚えていることを書き出します。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3f6",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3f7",
+									"text": "ポイントは、「集中できた気がするか」ではなく、",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k3f8",
+									"text": "実際に何を書き出せたか",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3f9",
+									"text": "で比べることです。気分のよさと、頭に残った量は、同じとは限りません。1回では内容の違いも影響するので、日を変え、順番を入れ替えて何回か試すと、傾向がつかみやすくなります。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3fa",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3fb",
+									"text": "曲を選ぶ手間も、減らしておく",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3fc",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3fd",
+									"text": "音楽アプリをスマホで操作していると、曲選びから通知の確認へと流れてしまうことがあります。使うなら、歌詞のない曲のリストを先に作り、再生したらスマホは手の届かない場所に置きます。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3fe",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k3fg",
+									"href": "/posts/deep-focus"
+								},
+								{
+									"_type": "link",
+									"_key": "k3fj",
+									"href": "/posts/smartphone-time"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3ff",
+									"text": "集中しやすい環境の整え方は",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k3fh",
+									"text": "『集中力は「意志」より「環境」でつくる』",
+									"marks": [
+										"k3fg"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3fi",
+									"text": "、スマホとの距離の取り方は",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k3fk",
+									"text": "『スマホを見る時間を減らしたい人のための、無理のない5つの工夫』",
+									"marks": [
+										"k3fj"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3fl",
+									"text": "でも紹介しています。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3fm",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3fn",
+									"text": "まとめ",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3fo",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3fp",
+									"text": "勉強中の音楽は、全部だめでも、全部よいわけでもありません。読むときや覚えるときは静かに、歌詞のある曲は避ける。気分を上げたいときは、始める前や軽い作業で使う。まずは次の10分を、音を止めて読んでみることから始めてみてください。",
+									"marks": []
+								}
+							]
+						}
+					],
+					"action": "次の10分は音楽を止めて読み、本を閉じて覚えていることを3つ書き出す。",
+					"books": "make-it-stick,deep-work"
+				},
+				"bylines": [
+					{
+						"byline": "byline-editorial"
+					}
+				],
+				"taxonomies": {
+					"category": [
+						"learning"
+					],
+					"tag": [
+						"research"
+					]
+				}
+			}
+		],
+		"pages": [
+			{
+				"id": "page-about",
+				"slug": "about",
+				"status": "published",
+				"data": {
+					"title": "このサイトについて",
+					"content": [
+						{
+							"_type": "block",
+							"_key": "k3fq",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3fr",
+									"text": "「あしたの習慣」は、自己啓発に特化したブログです。習慣づくり、考え方、時間の使い方、学び方、人間関係、睡眠や運動まで、昨日より少し楽に、少し前向きに過ごすためのヒントを紹介しています。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3fs",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3ft",
+									"text": "大切にしていること",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3fu",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3fv",
+									"text": "根拠のあることを書く。",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3fw",
+									"text": "心理学などの研究や、長く読み継がれている名著をもとに書いています。研究の結果が分かれていることや、効果が小さいとわかってきたことは、そのまま書きます。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3fx",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3fy",
+									"text": "すぐに試せる形にする。",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k3fz",
+									"text": "どの記事も、最後に「今日の一歩」をつけています。読んで終わりではなく、1つだけ試してみることを大切にしています。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k3g0",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3g1",
 									"text": "できないことを約束しない。",
 									"marks": [
 										"strong"
@@ -32916,7 +33643,7 @@
 								},
 								{
 									"_type": "span",
-									"_key": "k3db",
+									"_key": "k3g2",
 									"text": "「これで人生が変わる」「必ず成功する」といった言い方はしません。変わるのは、小さな行動を積み重ねたときです。",
 									"marks": []
 								}
@@ -32924,13 +33651,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k3dc",
+							"_key": "k3g3",
 							"style": "h2",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k3dd",
+									"_key": "k3g4",
 									"text": "ご注意",
 									"marks": []
 								}
@@ -32938,13 +33665,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k3de",
+							"_key": "k3g5",
 							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k3df",
+									"_key": "k3g6",
 									"text": "当サイトの内容は一般的な情報の提供を目的としたもので、医療や心理療法の代わりになるものではありません。強い落ち込みや不安、眠れない日が続くなどの不調があるときは、医療機関や専門の相談窓口に相談してください。",
 									"marks": []
 								}
@@ -32952,13 +33679,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k3dg",
+							"_key": "k3g7",
 							"style": "h2",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k3dh",
+									"_key": "k3g8",
 									"text": "紹介している本について",
 									"marks": []
 								}
@@ -32966,13 +33693,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k3di",
+							"_key": "k3g9",
 							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k3dj",
+									"_key": "k3ga",
 									"text": "記事で紹介している本には、Amazonへのリンクをつけています。当サイトはAmazonアソシエイト・プログラムに参加しており、リンクから商品が購入されると紹介料を受け取ることがあります。紹介する本は、記事の内容に関係のあるものだけを選んでいます。",
 									"marks": []
 								}
